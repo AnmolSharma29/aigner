@@ -60,7 +60,7 @@ export default function Header({
             }`}
             aria-pressed={isWarranty}
           >
-            Warranty
+            Warranty & Manuals
           </button>
 
           <button

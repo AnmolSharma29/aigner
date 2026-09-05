@@ -66,6 +66,44 @@ export default function RegistrationView() {
         Warranty Registration
       </h1> */}
 
+       <div className="w-full text-black px-6 md:px-10 py-8 md:py-10 mb-10 text-sm md:text-base leading-relaxed">
+        <h2 className="font-futura font-bold text-center tracking-[0.08em] uppercase text-sm md:text-base mb-4">
+          Your AIGNER Warranty
+        </h2>
+        <p className="mb-6">
+          Your AIGNER product is covered by a warranty from the date of purchase.
+          Warranty duration and registration requirements vary depending on the
+          product category.
+        </p>
+ 
+        <h3 className="font-futura font-bold tracking-[0.05em] uppercase text-sm md:text-base mb-1">
+          Jewellery, Writing Instruments &amp; Eyewear
+        </h3>
+        <p className="mb-6">
+          These products are covered by an{" "}
+          automatic 1-year international warranty from the date
+          of purchase.{" "}
+          No registration is required for the standard warranty.
+        </p>
+ 
+        <h3 className="font-futura font-bold tracking-[0.05em] uppercase text-sm md:text-base mb-1">
+          Timepieces
+        </h3>
+        <p className="mb-4">
+          AIGNER timepieces are covered by an{" "}
+          automatic 2-year international warranty from the date
+          of purchase.
+        </p>
+        <p>
+          Eligible timepieces can be extended to a{" "}
+          5-year warranty by completing the Warranty Extension
+          Form within{" "}
+          90-days of the purchase date. Please retain your
+          original purchase receipt, as it may be required for future warranty
+          claims.
+        </p>
+      </div>
+
       <div className="w-full">
         <iframe
           ref={iframeRef}

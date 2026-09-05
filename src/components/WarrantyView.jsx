@@ -197,7 +197,7 @@ export default function WarrantyView({ selectedCategory, onSelectCategory, onBac
             onClick={onBack}
             className="text-xs md:text-sm font-futura tracking-[0.2em] uppercase text-gray-500 hover:text-black transition-colors duration-300 mb-6 cursor-pointer"
           >
-            ← Back to Warranty
+            ← Back
           </button>
 
           <h1 className="text-2xl md:text-3xl lg:text-4xl font-futura font-bold tracking-[0.15em] uppercase mb-8 md:mb-10">
@@ -228,7 +228,7 @@ export default function WarrantyView({ selectedCategory, onSelectCategory, onBac
   return (
     <section className="max-w-6xl mx-auto px-4 md:px-8 mt-10 md:mt-16 pb-16 fade-in-up">
       <h1 className="text-center text-2xl md:text-3xl lg:text-4xl font-futura font-bold tracking-[0.15em] uppercase mb-10 md:mb-14">
-        Warranty
+        Warranty & Manuals
       </h1>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">

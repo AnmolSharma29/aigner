@@ -14,7 +14,7 @@ export default function ManualsView() {
   return (
     <section className="max-w-6xl mx-auto px-4 md:px-8 mt-10 md:mt-16 pb-16 fade-in-up">
       <h1 className="text-center text-2xl md:text-3xl lg:text-4xl font-futura font-bold tracking-[0.15em] uppercase mb-10 md:mb-14">
-        Manuals
+        Manuals 
       </h1>
 
       <div className="max-w-2xl mx-auto">
