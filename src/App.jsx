@@ -50,7 +50,7 @@ export default function App() {
               onBack={() => setWarrantyCategory(null)}
             />
           )}
-          {activeTab === "manuals" && <ManualsView />}
+          {/* {activeTab === "manuals" && <ManualsView />} */}
           {activeTab === "registration" && <RegistrationView />}
         </div>
       </main>

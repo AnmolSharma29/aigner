@@ -49,7 +49,7 @@ export default function Header({
 
       {/* Tabs */}
       <nav className="max-w-6xl mx-auto px-4 md:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
           <button
             type="button"
             onClick={onWarrantyClick}
@@ -63,7 +63,7 @@ export default function Header({
             Warranty & Manuals
           </button>
 
-          <button
+          {/* <button
             type="button"
             onClick={onManualsClick}
             className={`${tabBase} ${
@@ -74,7 +74,7 @@ export default function Header({
             aria-pressed={isManuals}
           >
             Manuals
-          </button>
+          </button> */}
 
           <button
             type="button"

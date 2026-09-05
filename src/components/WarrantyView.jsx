@@ -135,6 +135,8 @@ const categories = [
 const warrantyContent = {
   timepieces: {
     title: "Timepieces Warranty",
+    manualFile: "/manuals/aigner-timepieces-manual.pdf",
+    manualLabel: "Timepieces Manual",
     sections: [
       {
         paragraphs: [
@@ -148,6 +150,8 @@ const warrantyContent = {
 
   jewellery: {
     title: "Jewellery Warranty",
+    manualFile: "/manuals/aigner-jewellery-care-guide.pdf",
+    manualLabel: "Jewellery Care Guide",
     sections: [
       {
         paragraphs: [
@@ -160,6 +164,8 @@ const warrantyContent = {
 
   "writing-instruments": {
     title: "Writing Instruments Warranty",
+    manualFile: "/manuals/aigner-writing-instruments-manual.pdf",
+    manualLabel: "Writing Instruments Manual",
     sections: [
       {
         paragraphs: [
@@ -172,6 +178,8 @@ const warrantyContent = {
 
   eyewear: {
     title: "Eyewear Warranty",
+    manualFile: "/manuals/aigner-eyewear-care-guide.pdf",
+    manualLabel: "Eyewear Care Guide",
     sections: [
       {
         paragraphs: [
@@ -220,6 +228,29 @@ export default function WarrantyView({ selectedCategory, onSelectCategory, onBac
               </div>
             ))}
           </div>
+
+          {/* Download Manual button */}
+          {content?.manualFile && (
+            <div className="mt-10">
+              <a
+                href={content.manualFile}
+                download
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-aigner-gray)] text-white text-xs md:text-sm font-futura tracking-[0.2em] uppercase
+                           hover:bg-[#333] transition-colors duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  className="w-4 h-4"
+                >
+                  <path d="M10 3a.75.75 0 0 1 .75.75v7.69l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 1 1 1.06-1.06l2.22 2.22V3.75A.75.75 0 0 1 10 3Z" />
+                  <path d="M3 15.75a.75.75 0 0 1 .75-.75h12.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z" />
+                </svg>
+                Download {content.manualLabel || "Manual"}
+              </a>
+            </div>
+          )}
         </div>
       </section>
     );
