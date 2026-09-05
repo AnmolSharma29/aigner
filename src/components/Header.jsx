@@ -86,7 +86,7 @@ export default function Header({
             }`}
             aria-pressed={isRegistration}
           >
-            Warranty Registration
+            Warranty Extension
           </button>
         </div>
       </nav>
