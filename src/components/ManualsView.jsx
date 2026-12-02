@@ -5,10 +5,10 @@
 export default function ManualsView() {
   // Example structure - replace with real manuals when available
   const manuals = [
-    { name: "Timepieces Manual", file: "#" },
-    { name: "Jewellery Care Guide", file: "#" },
-    { name: "Writing Instruments Manual", file: "#" },
-    { name: "Eyewear Care Guide", file: "#" },
+    { name: "Timepieces Manual", file: "/manuals/AIG_WATCH-Manual_2026-Web.pdf" },
+    { name: "Jewellery Care Guide", file: "/manuals/AIG_JEWELLERY-PENS-EYEWEAR-Manual_2026_Web.pdf" },
+    { name: "Writing Instruments Manual", file: "/manuals/AIG_JEWELLERY-PENS-EYEWEAR-Manual_2026_Web.pdf" },
+    { name: "Eyewear Care Guide", file: "/manuals/AIG_EYEWEAR-Manual_2026_Web.pdf" },
   ];
 
   return (
@@ -28,6 +28,7 @@ export default function ManualsView() {
             >
               <a
                 href={manual.file}
+                download
                 className="flex items-center justify-between py-5 md:py-6 px-2 md:px-4 group transition-colors duration-300 hover:bg-gray-50"
               >
                 <span className="text-sm md:text-base font-futura tracking-[0.15em] uppercase">

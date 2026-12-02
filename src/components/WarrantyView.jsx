@@ -135,7 +135,7 @@ const categories = [
 const warrantyContent = {
   timepieces: {
     title: "Timepieces Warranty",
-    manualFile: "/manuals/aigner-timepieces-manual.pdf",
+    manualFile: "/manuals/AIG_WATCH-Manual_2026-Web.pdf",
     manualLabel: "Timepieces Manual",
     sections: [
       {
@@ -150,7 +150,7 @@ const warrantyContent = {
 
   jewellery: {
     title: "Jewellery Warranty",
-    manualFile: "/manuals/aigner-jewellery-care-guide.pdf",
+    manualFile: "/manuals/AIG_JEWELLERY-PENS-EYEWEAR-Manual_2026_Web.pdf",
     manualLabel: "Jewellery Care Guide",
     sections: [
       {
@@ -164,7 +164,7 @@ const warrantyContent = {
 
   "writing-instruments": {
     title: "Writing Instruments Warranty",
-    manualFile: "/manuals/aigner-writing-instruments-manual.pdf",
+    manualFile: "/manuals/AIG_JEWELLERY-PENS-EYEWEAR-Manual_2026_Web.pdf",
     manualLabel: "Writing Instruments Manual",
     sections: [
       {
@@ -178,7 +178,7 @@ const warrantyContent = {
 
   eyewear: {
     title: "Eyewear Warranty",
-    manualFile: "/manuals/aigner-eyewear-care-guide.pdf",
+    manualFile: "/manuals/AIG_EYEWEAR-Manual_2026_Web.pdf",
     manualLabel: "Eyewear Care Guide",
     sections: [
       {
